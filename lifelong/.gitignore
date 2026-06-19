@@ -1,0 +1,11 @@
+build
+**/.vscode
+output*
+debug.txt
+__pycache__
+logs
+*.log
+callgrind.out.*
+maps/**/*.png
+mapf_instance.txt
+*png
