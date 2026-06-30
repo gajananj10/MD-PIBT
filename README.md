@@ -17,8 +17,7 @@ This repository is the official implementation of MD-PIBT, introduced in the pap
 Each directory contains an implementation of MD-PIBT for one-shot/lifelong MAPF of different agent dyanmic models:
 
 1. `lifelong`: Lifelong MAPF with Pebble Motion and Rotational Motion agents.
-2. `oneshot-pm`: oneshot MAPF with Pebble Motion agents.
-3. `oneshot-pmla`: oneshot MAPF with Pebble Motion with large agent.
+2. `oneshot-pm`: oneshot MAPF with Pebble Motion agents with homogeneous and heterogeneous sizes.
 
 Detailed instructions on building and using the code are inside each corresponding directory.
 
