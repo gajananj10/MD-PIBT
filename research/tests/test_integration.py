@@ -22,12 +22,14 @@ MAPS = os.path.join(HERE, "..", "..", "oneshot", "maps", "small")
 
 
 def simulate(map_name, scen, n, *, restore, cache, bump, strat="EPIBT", max_replans=100,
-             seed=0, steps=None, check=True, parent_strat="10"):
+             seed=0, steps=None, check=True, parent_strat="10", rooted_check=None):
     M = mdpibt_loader.load_original()
     M.tqdm = lambda total=None: SimpleNamespace(update=lambda *a: None, close=lambda: None)
     stats = instrumentation.Stats()
     instrumentation.instrument(M, stats)
-    cfg = selective_mdpibt.Config(restore=restore, cache=cache, check_invariants=check)
+    if rooted_check is None:  # I3 is asserted for the upstream logic and for the rooted policy
+        rooted_check = check and restore in ("none", "rooted")
+    cfg = selective_mdpibt.Config(restore=restore, cache=cache, check_invariants=check, check_rootedness=rooted_check)
     instrumentation.set_inner_winPIBTPro(M, selective_mdpibt.make_winPIBTPro(M, cfg, stats))
     grid = M.parse_map_file(os.path.join(MAPS, "maps", map_name + ".map"))
     starts, goals = M.parse_scene(os.path.join(MAPS, "mapf-scen-random", f"{map_name}-random-{scen}.scen"))
@@ -52,8 +54,8 @@ CASES = [
 ]
 
 
-@pytest.mark.parametrize("restore,cache", [("none", False), ("none", True), ("cascade", False),
-                                           ("cascade", True), ("independent", False)])
+@pytest.mark.parametrize("restore,cache", [("none", False), ("none", True), ("rooted", False), ("rooted", True),
+                                           ("cascade", False), ("independent", False)])
 @pytest.mark.parametrize("case", CASES, ids=lambda c: f"{c[0]}-s{c[1]}-n{c[2]}-b{c[3]}-{c[4]}")
 def test_invariants_and_validity(case, restore, cache):
     m, s, n, b, strat = case
@@ -64,7 +66,7 @@ def test_invariants_and_validity(case, restore, cache):
 
 def test_fallback_path_with_tiny_replan_budget():
     """max_replans=2 forces many safe-path fallbacks (multi-parent clears) in every variant."""
-    for restore in ("none", "cascade", "independent"):
+    for restore in ("none", "rooted", "cascade", "independent"):
         stats, v, _ = simulate("empty-8-8", 1, 32, restore=restore, cache=True, bump=1000, max_replans=2)
         assert v["valid"], v["errors"]
         assert stats.c["fallbacks"] > 0
@@ -75,7 +77,7 @@ def test_selective_restores_and_rejects_in_dense_instances():
     tot = {}
     for case in CASES[:3]:
         m, s, n, b, strat = case
-        stats, v, _ = simulate(m, s, n, restore="cascade", cache=False, bump=b, strat=strat, check=False)
+        stats, v, _ = simulate(m, s, n, restore="rooted", cache=False, bump=b, strat=strat, check=False)
         assert v["valid"]
         for k, val in stats.c.items():
             tot[k] = tot.get(k, 0) + val
@@ -113,3 +115,17 @@ def test_restore_none_without_cache_matches_upstream_paths():
     out = M2.simulate(grid, dists, starts, goals, 60, args)[0]
     assert np.array_equal(ref, out)
     assert st.c["clear_subtree_calls"] > 0
+
+
+def test_rooted_policy_never_restores_unqueued_agents():
+    stats, v, _ = simulate("random-32-32-20", 1, 120, restore="rooted", cache=False, bump=1000)
+    assert v["valid"]
+    assert stats.c.get("restored_not_in_queue", 0) == 0 and stats.c.get("restored_without_hard_parent", 0) == 0
+    assert stats.c.get("I3_violations", 0) == 0
+
+
+def test_cascade_v1_policy_can_break_rootedness():
+    """Documents the S1 liveness finding: v1 restores agents upstream would leave unplanned (I3 violations)."""
+    stats, v, _ = simulate("random-32-32-20", 1, 120, restore="cascade", cache=False, bump=1000, rooted_check=False)
+    assert v["valid"]
+    assert stats.c.get("restored_not_in_queue", 0) > 0

@@ -22,9 +22,10 @@ import numpy as np
 
 @dataclass
 class Config:
-    restore: str = "cascade"   # none | cascade | independent
+    restore: str = "rooted"    # none | rooted (R0-R5, default) | cascade (R0-R4, v1) | independent (R0-R3)
     cache: bool = False
     check_invariants: bool = False  # test-only: assert I1/I2 (+ record edge asymmetry) after every step
+    check_rootedness: bool = False  # test-only: also assert I3 (every planned non-root, non-forced agent has a hard parent)
 
 
 @dataclass
@@ -66,16 +67,20 @@ def conflicts_with_table(path, agent_id, start_pos, table, curr_map_layout, owne
 
 
 def check_restorable(entry, *, policy, start_pos, agent_paths, reservations, safe_reservations,
-                     curr_map_layout, forced_wait_agents, temp_member, max_bump_agents, M=None, stats=None):
-    """Return (ok, reason). Conditions R0-R4 of 01_formal_preservation_conditions.md §2.1."""
+                     curr_map_layout, forced_wait_agents, temp_member, max_bump_agents, M=None, stats=None,
+                     in_queue=None):
+    """Return (ok, reason). Conditions R0-R5 of 01_formal_preservation_conditions.md §2.1 / §6."""
     d = entry.agent_id
     # R0: stale entry / forced agent
     if d in agent_paths:
         return False, "R0_already_planned"
     if d in forced_wait_agents:
         return False, "R0_forced"
-    # R4 (cascade): every stash-time hard parent must be planned now
-    if policy == "cascade":
+    # R5 (rooted): only agents the upstream is about to re-plan itself (queued => has a hard parent in P)
+    if policy == "rooted" and not in_queue:
+        return False, "R5_not_queued"
+    # R4 (cascade, rooted): every stash-time hard parent must be planned now
+    if policy in ("cascade", "rooted"):
         for h in entry.hard_parents:
             if h not in agent_paths:
                 return False, "R4_parent_not_planned"
@@ -298,15 +303,21 @@ def make_winPIBTPro(M, cfg, stats):
                     member = make_temp_member(find_path_strat, d, priority_rank, cur_rank, agent_counters,
                                               max_replans, agent_paths, visited_agents)
                     start = tuple(current_positions[d])
+                    node = root_nodes_dict[d]
+                    in_queue = any(n is node for n in agent_queue.queue)
                     ok, reason = check_restorable(
-                        entry, policy=cfg.restore, start_pos=start, agent_paths=agent_paths,
+                        entry, in_queue=in_queue, policy=cfg.restore, start_pos=start, agent_paths=agent_paths,
                         reservations=reservations, safe_reservations=safe_reservations,
                         curr_map_layout=curr_map_layout, forced_wait_agents=forced_wait_agents,
                         temp_member=member, max_bump_agents=max_bump_agents, M=M, stats=stats)
                     stats.c["restore_" + reason] += 1
                     if not ok:
                         continue  # conservative: d stays exactly as upstream clear left it
-                    node = root_nodes_dict[d]
+                    # diagnostics only: was d queued (upstream would re-plan it) / does it have a hard parent?
+                    stats.c["restored_in_queue" if in_queue else "restored_not_in_queue"] += 1
+                    stats.c["restored_with_hard_parent" if node.parents else "restored_without_hard_parent"] += 1
+                    if not node.parents:
+                        stats.orphan_restored = getattr(stats, "orphan_restored", set()) | {int(d)}
                     accept(node, entry.path, start)
                     node.all_paths = entry.all_paths
                     node.path_attempts = entry.path_attempts
@@ -329,6 +340,11 @@ def make_winPIBTPro(M, cfg, stats):
                 if viol:
                     raise AssertionError(f"invariant violated {where}: {viol[:5]}")
                 stats.c["edge_asymmetries"] += len(edge_asymmetries(root_nodes_dict))
+                orphans = [int(a) for a in agent_paths if a not in forced_wait_agents
+                           and root_nodes_dict[a] is not root_nodes[idx] and not root_nodes_dict[a].parents]
+                stats.c["I3_violations"] += len(orphans)
+                if orphans and cfg.check_rootedness:
+                    raise AssertionError(f"I3 violated {where}: planned agents without hard parent {orphans[:5]}")
 
             while agent_queue.queue:
                 if cfg.check_invariants:
@@ -378,6 +394,14 @@ def make_winPIBTPro(M, cfg, stats):
                             if selective:
                                 triggers.add(p_to_replan.agent_id)
                         else:
+                            stats.parentless_failure = {
+                                "agent": int(cur_agent.agent_id), "is_component_root": bool(cur_agent is root_nodes[idx]),
+                                "counter": int(agent_counters[cur_agent.agent_id]),
+                                "path_attempts": int(cur_agent.path_attempts), "n_candidates": len(cur_agent.all_paths),
+                                "planned_in_component": len(agent_paths),
+                                "was_restored_without_hard_parent": int(cur_agent.agent_id) in getattr(stats, "orphan_restored", set()),
+                                "planned_without_hard_parent": sum(1 for a in agent_paths if not root_nodes_dict[a].parents
+                                                                   and root_nodes_dict[a] is not root_nodes[idx])}
                             M.pdb.set_trace()
                     else:
                         if cur_agent.parents:

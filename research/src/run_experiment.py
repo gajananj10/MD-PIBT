@@ -95,7 +95,7 @@ def build(args):
 def main(argv=None):
     p = argparse.ArgumentParser()
     p.add_argument("--algo", default="original", choices=["original", "selective"])
-    p.add_argument("--restore", default="cascade", choices=["none", "cascade", "independent"])
+    p.add_argument("--restore", default="rooted", choices=["none", "rooted", "cascade", "independent"])
     p.add_argument("--cache", type=lambda x: str(x).lower() == "true", default=False)
     p.add_argument("--tiebreak", default="global", choices=["global", "controlled"])
     p.add_argument("--tag", default="")

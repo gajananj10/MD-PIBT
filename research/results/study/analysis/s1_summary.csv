@@ -1,0 +1,2 @@
+setting,variant,runs,completed,liveness_failures,valid,invalid,success,fbp_calls,candidate_evals,candidate_list_builds,candidate_list_rebuilds,cache_hits,replan_requests,fallbacks,invalidated_agents,invalidated_planned,stashed,preserved_plans,restore_checks,collision_checks_total,windows
+1,orig,86,85,1,85,0,50,2762169,7535621,2736403,64603,0,25723,43.0,25766,0,0,0,0,10432254,16871

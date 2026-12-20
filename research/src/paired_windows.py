@@ -36,8 +36,8 @@ from run_experiment import apply_controlled_tiebreak, _PdbTrap  # noqa: E402
 VARIANTS = {
     "orig": None,
     "cache": selective_mdpibt.Config(restore="none", cache=True),
-    "restore": selective_mdpibt.Config(restore="cascade", cache=False),
-    "combo": selective_mdpibt.Config(restore="cascade", cache=True),
+    "restore": selective_mdpibt.Config(restore="rooted", cache=False),
+    "combo": selective_mdpibt.Config(restore="rooted", cache=True),
 }
 KEYS = ["fbp_calls", "candidate_evals", "bump_checks", "restore_checks", "collision_checks_total",
         "candidate_list_builds", "candidate_list_rebuilds", "cache_hits", "candidate_paths_generated",

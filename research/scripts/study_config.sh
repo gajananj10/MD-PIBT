@@ -9,4 +9,4 @@ S2_CONFIGS=$(expand "1 2 3");     S2_SEEDS="0"
 S3_CONFIGS=$(expand "1");         S3_SEEDS="0"; S3_REPS=3
 SETTINGS="1 1000"   # max_bump_agents: standard (README default) and multi-dependency stress setting
 # all variants use the controlled tie-break (identical tie-breaking for every algorithm)
-VARIANTS="orig=--algo,original,--tiebreak,controlled cache=--algo,selective,--restore,none,--cache,true,--tiebreak,controlled restore=--algo,selective,--restore,cascade,--tiebreak,controlled combo=--algo,selective,--restore,cascade,--cache,true,--tiebreak,controlled"
+VARIANTS="orig=--algo,original,--tiebreak,controlled cache=--algo,selective,--restore,none,--cache,true,--tiebreak,controlled restore=--algo,selective,--restore,rooted,--tiebreak,controlled combo=--algo,selective,--restore,rooted,--cache,true,--tiebreak,controlled"

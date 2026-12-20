@@ -189,3 +189,44 @@ When a restoration succeeds, it replaces one enumeration (`O(K w + K log K)`) pl
 restoration has nothing to act on. With `B = 1000`, invalidated planned agents are a minority of all rebuilds. The
 possible saving is therefore bounded by the rebuild share of enumeration time, which is ≤ 14% of builds in the probe
 runs. This bound is reported before any comparison is made.
+
+## 6. Revision after the controlled study (S1): rootedness, condition R5
+
+**Finding.** In the S1 multi-dependency runs (max_bump_agents=1000, 100 configurations), the v1 policy
+(R0–R4, `cascade`) reached the upstream's "failing agent without a parent" state (`pdb.set_trace`, l.596)
+in **21/100 runs**, both with and without the cache. The original had **0/100**. All produced
+solutions were valid, so the safety theorem of §3 was not contradicted. Liveness was.
+
+**Diagnosis** (`work/diag.py`, the diagnostic counters `restored_not_in_queue`, `restored_without_hard_parent`
+and `parentless_failure` in `selective_mdpibt.py`):
+
+* In every reproduced crash, the failing agent had earlier been restored *without any hard parent*.
+* Every restoration without a hard parent was a restoration of an agent **not in the queue**. That is an agent
+  the upstream clear had dropped, which would have stayed unplanned on its safe path.
+* Such an agent `d` is planned but unreachable from the component root via hard edges. When a hard child of `d`
+  later fails, `d` is selected as the parent to replan and is inserted at the queue front. When `d` itself then
+  fails, it has no parent to escalate to.
+
+**Invariant I3 (rootedness).** Every `a ∈ P` that is not the component root and not forced (`a ∉ F`) has at least one
+hard parent.
+
+* Upstream maintains it: an agent is planned only when taken from the queue. Agents are queued only as hard
+  children, as re-queued nodes that still have a hard parent, or as the replanning parent `p`, which was itself planned
+  and rooted. Clears remove children together with their incoming edges.
+* This is an argument, not a proof. Empirically, I3 is asserted before every queue iteration in the integration tests
+  with `restore=none`, and no violation occurred.
+* I3 is what guarantees that a planned agent asked to replan can escalate.
+
+**R5 (rooted).** Restore `d` only if `d ∈ Q`, i.e. only if the upstream is itself about to re-plan `d`.
+
+* A queued `d` has at least one hard parent in `P`.
+* Restoration then never plans an agent the upstream would leave unplanned. It only replaces a re-search the
+  upstream is about to perform, with the same hard parents.
+* `Eff` keeps `d`'s incoming hard edges, so I3 is preserved.
+
+R5 is a liveness/fidelity condition. The safety theorem (§3, R0–R1) is unchanged.
+
+**Default policy is now `rooted` = R0–R5.** `cascade` (R0–R4) is kept only to reproduce the v1 finding.
+`tests/test_integration.py::test_cascade_v1_policy_can_break_rootedness` documents it, and
+`test_rooted_policy_never_restores_unqueued_agents` together with the I3 assertion guard the fix. Liveness of the
+rooted policy is **not proven**. It is measured in the re-run study.

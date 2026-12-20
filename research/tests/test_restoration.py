@@ -299,3 +299,25 @@ def test_upstream_clear_subtree_invalidates_whole_subtree_and_promotes_soft():
     queued = {n.agent_id for n in q.queue}
     assert queued == {2, 3}  # 2 keeps hard parent 9; 3 got hard parent 5
     assert all(k[0] != 1 or v in (4, 5) for k, v in res.items())
+
+
+# ---------------------------------------------------------------- R5 (rooted policy, added after the S1 liveness finding)
+
+def test_R5_rooted_restores_only_queued_agents():
+    planned = {0: [(1, 0), (2, 0), (3, 0)]}
+    e = entry(1, D_PATH, parents=[0])
+    res, sres = table(planned), table(SAFE)
+    kw = dict(start_pos=STARTS[1], agent_paths=planned, reservations=res, safe_reservations=sres,
+              curr_map_layout=layout(STARTS), forced_wait_agents=set(), temp_member=lambda o: False,
+              max_bump_agents=1000)
+    ok, why = check_restorable(e, policy="rooted", in_queue=False, **kw)
+    assert not ok and why == "R5_not_queued"
+    ok, why = check_restorable(e, policy="rooted", in_queue=True, **kw)
+    assert ok
+    # R5 does not replace R4: a queued agent whose stash-time parent is not planned is still rejected
+    e2 = entry(1, D_PATH, parents=[0, 3])
+    ok, why = check_restorable(e2, policy="rooted", in_queue=True, **kw)
+    assert not ok and why == "R4_parent_not_planned"
+    # cascade (v1) ignores queue membership
+    ok, _ = check_restorable(e, policy="cascade", in_queue=False, **kw)
+    assert ok

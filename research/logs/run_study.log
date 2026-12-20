@@ -1,0 +1,511 @@
+S1 start 10:21:14
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s5_n200_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s1_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s2_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s3_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s3_n250_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s4_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s4_n250_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s5_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__random-32-32-20_s5_n250_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__warehouse-10-20-10-2-1_s5_n150_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__warehouse-10-20-10-2-1_s3_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s2_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s3_n200_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s4_n200_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s5_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s2_n300_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s2_n300_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s3_n300_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s3_n300_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s5_n300_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/restore__room-64-64-8_s4_n300_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s5_n200_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s1_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s2_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s3_n250_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s3_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s4_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s4_n250_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s5_n250_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__random-32-32-20_s5_n250_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__warehouse-10-20-10-2-1_s5_n150_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__warehouse-10-20-10-2-1_s3_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s2_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s3_n200_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s4_n200_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s5_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s2_n300_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s2_n300_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s3_n300_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s3_n300_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s4_n300_b1000_seed1.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s1_b1000/paths/combo__room-64-64-8_s5_n300_b1000_seed0.npy'
+S1 end 10:50:49
+S2 start 10:50:49
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-orig__warehouse-10-20-10-2-1_s2_n100_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-orig__warehouse-10-20-10-2-1_s2_n100_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__random-32-32-20_s1_n250_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__random-32-32-20_s1_n250_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__random-32-32-20_s2_n250_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__random-32-32-20_s2_n250_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__random-32-32-20_s3_n250_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__random-32-32-20_s3_n250_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__warehouse-10-20-10-2-1_s3_n200_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__warehouse-10-20-10-2-1_s3_n200_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__room-64-64-8_s2_n200_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__room-64-64-8_s2_n200_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__room-64-64-8_s2_n300_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__room-64-64-8_s2_n300_b1000_seed0.npy: No such file or directory
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__room-64-64-8_s3_n300_b1000_seed0.npy'
+sha256sum: /home/user/MD-PIBT/research/results/study/s2_b1000/paths/drv-restore__room-64-64-8_s3_n300_b1000_seed0.npy: No such file or directory
