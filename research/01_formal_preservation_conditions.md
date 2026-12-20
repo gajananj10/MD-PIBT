@@ -197,7 +197,7 @@ runs. This bound is reported before any comparison is made.
 in **21/100 runs**, both with and without the cache. The original had **0/100**. All produced
 solutions were valid, so the safety theorem of §3 was not contradicted. Liveness was.
 
-**Diagnosis** (`work/diag.py`, the diagnostic counters `restored_not_in_queue`, `restored_without_hard_parent`
+**Diagnosis** (`tools/diag_liveness.py`, the diagnostic counters `restored_not_in_queue`, `restored_without_hard_parent`
 and `parentless_failure` in `selective_mdpibt.py`):
 
 * In every reproduced crash, the failing agent had earlier been restored *without any hard parent*.

@@ -140,7 +140,7 @@ measurement.
 
 ## 6. Why the cache is slower despite identical decisions and fewer builds
 
-* Serial probe (`analysis/gc_probe_random-32-32-20_s1_n200_b1000.jsonl`; one configuration, single runs, so this is
+* Serial probe (`tools/gc_probe.py`, output in `analysis/gc_probe_random-32-32-20_s1_n200_b1000.jsonl`; one configuration, single runs, so this is
   mechanism evidence, not a measurement):
 
 | Variant | GC | Simulate time (s) | GC collections | GC time (s) |
