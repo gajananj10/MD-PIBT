@@ -1,6 +1,6 @@
-date_utc: 2026-12-20T10:21:14Z
-git_commit: 280fd93fcf6f76adf6ccdfb7ab91425d430f4f99
-git_status_dirty_files: 3
+date_utc: 2026-12-20T11:06:44Z
+git_commit: a7c7b08d9a470b8e4c6fa6d475962628b5280fdf
+git_status_dirty_files: 1616
 upstream_MDPIBT.py_sha256: b6087b1c679baffeb760c2b198293d4ba561a2ed3ad70b9487a577922eb1a11e
 python: Python 3.13.18
 kernel: Linux 6.18.44-fc-v3140
@@ -23,7 +23,9 @@ pip_freeze:
   pyparsing==3.3.4
   pytest==9.2.0
   python-dateutil==4.0.0
+  scipy==1.18.1
   seaborn==0.13.2
+  tabulate==0.10.0
   tqdm==4.70.2
   tzdata==2026.6
 study_config:
@@ -38,5 +40,5 @@ study_config:
   S3_CONFIGS=$(expand "1");         S3_SEEDS="0"; S3_REPS=3
   SETTINGS="1 1000"   # max_bump_agents: standard (README default) and multi-dependency stress setting
   # all variants use the controlled tie-break (identical tie-breaking for every algorithm)
-  VARIANTS="orig=--algo,original,--tiebreak,controlled cache=--algo,selective,--restore,none,--cache,true,--tiebreak,controlled restore=--algo,selective,--restore,cascade,--tiebreak,controlled combo=--algo,selective,--restore,cascade,--cache,true,--tiebreak,controlled"
+  VARIANTS="orig=--algo,original,--tiebreak,controlled cache=--algo,selective,--restore,none,--cache,true,--tiebreak,controlled restore=--algo,selective,--restore,rooted,--tiebreak,controlled combo=--algo,selective,--restore,rooted,--cache,true,--tiebreak,controlled"
 COMMON: --maxSteps 2x --timeLimit 600 --window_size 3 --max_replans 100 --commit_steps 1 --max_bump_agents 1 --find_path_strat EPIBT --allow_replan_l2h true --parent_selection_strat 10

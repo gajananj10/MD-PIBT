@@ -27,7 +27,10 @@ STUDY = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__fil
 OUT = os.path.join(STUDY, "analysis"); FIG = os.path.join(OUT, "figures")
 os.makedirs(FIG, exist_ok=True)
 VARS = ["orig", "cache", "restore", "combo"]
-LABEL = {"orig": "Original", "cache": "Cache only", "restore": "Restoration only", "combo": "Restoration + cache"}
+V1 = ["restore_v1", "combo_v1"]  # archived cascade policy (R0-R4), see formal doc §6
+LABEL = {"orig": "Original", "cache": "Cache only", "restore": "Restoration only (rooted)",
+         "combo": "Restoration (rooted) + cache", "restore_v1": "Restoration v1 (cascade)",
+         "combo_v1": "Restoration v1 (cascade) + cache"}
 COLOR = {"orig": "#257de0", "cache": "#f47230", "restore": "#00b894", "combo": "#f2a600"}  # validated default slots 1-4
 SETTING = {1: "standard (max_bump_agents=1)", 1000: "multi-dependency stress (max_bump_agents=1000)"}
 RNG = np.random.default_rng(12345)
@@ -55,9 +58,11 @@ def cfg_of(tag):
 def load_s1():
     rows = []
     for B in (1, 1000):
-        for f in glob.glob(os.path.join(STUDY, f"s1_b{B}", "parts", "*.jsonl")):
+        files = [(f, "") for f in glob.glob(os.path.join(STUDY, f"s1_b{B}", "parts", "*.jsonl"))]
+        files += [(f, "_v1") for f in glob.glob(os.path.join(STUDY, f"s1_b{B}_v1cascade", "parts", "*.jsonl"))]
+        for f, suffix in files:
             r = json.loads(open(f).readline()); r["setting"] = B
-            r["variant"], r["config"] = cfg_of(r["tag"])
+            r["variant"], r["config"] = cfg_of(r["tag"]); r["variant"] += suffix
             base = f[:-6]
             txt = open(base + ".valid.json").read().strip() if os.path.exists(base + ".valid.json") else ""
             r["crashed"] = bool(r.get("error")) or not txt
@@ -78,7 +83,9 @@ def load_s1():
 
 EFFORT = ["fbp_calls", "candidate_evals", "candidate_list_builds", "candidate_list_rebuilds", "cache_hits",
           "replan_requests", "fallbacks", "invalidated_agents", "invalidated_planned", "stashed", "preserved_plans",
-          "restore_checks", "collision_checks_total", "windows"]
+          "restore_checks", "collision_checks_total", "windows", "restored_not_in_queue",
+          "restored_without_hard_parent", "restore_R5_not_queued", "restore_R1_reservation_conflict",
+          "restore_R4_parent_not_planned", "restore_R2_protected_safe_path", "restore_R3_bump_bound"]
 
 
 def analyze_s1(d):
@@ -96,7 +103,11 @@ def analyze_s1(d):
     s.to_csv(os.path.join(OUT, "s1_summary.csv"))
     say(s[["runs", "completed", "liveness_failures", "valid", "invalid", "success", "replan_requests",
            "invalidated_planned", "stashed", "preserved_plans", "candidate_list_builds", "candidate_evals"]].to_markdown())
-    bd = d.groupby(["setting", "mapname", "N", "variant"]).success.sum().unstack("variant").reindex(columns=VARS)
+    say("\nRestoration outcomes (sums; v1 runs that crashed report counters only up to the crash):\n")
+    say(s[["stashed", "preserved_plans", "restored_not_in_queue", "restore_R1_reservation_conflict",
+           "restore_R4_parent_not_planned", "restore_R5_not_queued", "restore_R2_protected_safe_path",
+           "restore_R3_bump_bound"]].to_markdown())
+    bd = d.groupby(["setting", "mapname", "N", "variant"]).success.sum().unstack("variant").reindex(columns=VARS + V1)
     bd.to_csv(os.path.join(OUT, "s1_by_density.csv"))
     say("\nSuccess count per density (10 runs each = 5 scenarios x 2 seeds):\n")
     say(bd.to_markdown())
@@ -106,7 +117,7 @@ def analyze_s1(d):
         x = d[(d.setting == B) & ~d.crashed]
         piv = x.pivot_table(index="key", columns="variant", values=["flowtime", "makespan", "success", "sha256"],
                             aggfunc="first")
-        for v in VARS[1:]:
+        for v in VARS[1:] + V1:
             if ("flowtime", v) not in piv:
                 continue
             ok = piv[("flowtime", v)].notna() & piv[("flowtime", "orig")].notna()
@@ -135,15 +146,15 @@ def analyze_s1(d):
 
 
 # ------------------------------------------------------------------ S2
-def load_s2():
+def load_s2(suffix=""):
     runs = []
     for B in (1, 1000):
-        for f in glob.glob(os.path.join(STUDY, f"s2_b{B}", "summ", "*.jsonl")):
+        for f in glob.glob(os.path.join(STUDY, f"s2_b{B}{suffix}", "summ", "*.jsonl")):
             s = json.loads(open(f).readline()); s["setting"] = B
             base = f[:-6]
             txt = open(base + ".valid.json").read().strip() if os.path.exists(base + ".valid.json") else ""
             s["valid"] = json.loads(txt)["valid"] if txt else None
-            wf = os.path.join(STUDY, f"s2_b{B}", "windows", s["tag"] + ".csv.gz")
+            wf = os.path.join(STUDY, f"s2_b{B}{suffix}", "windows", s["tag"] + ".csv.gz")
             w = pd.read_csv(wf) if os.path.exists(wf) else None
             runs.append((s, w))
     return runs
@@ -153,8 +164,8 @@ S2M = ["fbp_calls", "candidate_evals", "candidate_list_builds", "collision_check
        "invalidated_planned", "preserved_plans", "t_window", "h_end", "n_progress", "n_forced"]
 
 
-def analyze_s2(runs):
-    say("\n## S2 paired-window analysis (all variants plan from the identical window input; driver commits)\n")
+def analyze_s2(runs, label=""):
+    say(f"\n## S2 paired-window analysis{label} (all variants plan from the identical window input; driver commits)\n")
     rl = []
     act = []
     sanity = []
@@ -181,7 +192,11 @@ def analyze_s2(runs):
                         "windows": len(sub),
                         **{f"{m}_{v}": sub[(m, v)].sum() for m in ("candidate_evals", "candidate_list_builds", "t_window")
                            for v in ("orig", "restore")}})
-    rl = pd.DataFrame(rl); rl.to_csv(os.path.join(OUT, "s2_run_level.csv"), index=False)
+    sfx = "_v1cascade" if label else ""
+    rl = pd.DataFrame(rl); rl.to_csv(os.path.join(OUT, f"s2_run_level{sfx}.csv"), index=False)
+    say("Driver runs: " + ", ".join(f"B={B} driver={d}: {len(g)} runs, liveness errors {int(g.run_error.notna().sum())}, "
+                                    f"invalid {int((g.valid == False).sum())}"
+                                    for (B, d), g in rl[rl.variant == "orig"].groupby(["setting", "driver"])) + "\n")
     say(f"Harness sanity: windows where cache-only differs from original on identical input: {sum(sanity)} "
         f"(must be 0; cache is behaviour-identical under controlled tie-break).\n")
     eff = []
@@ -201,7 +216,7 @@ def analyze_s2(runs):
             r["h_end_runs_worse"] = int((dh > 0).sum())
             r["n_forced_diff"] = int((x.n_forced - base.loc[x.index, "n_forced"]).sum())
             eff.append(r)
-    eff = pd.DataFrame(eff); eff.to_csv(os.path.join(OUT, "s2_paired_effects.csv"), index=False)
+    eff = pd.DataFrame(eff); eff.to_csv(os.path.join(OUT, f"s2_paired_effects{sfx}.csv"), index=False)
     say("Per-run summed effort on identical window inputs, ratio vs original (geometric mean over runs, 95% bootstrap CI). "
         "t_window is in-process wall time measured while S2 ran 4 processes in parallel (indicative only):\n")
     cols = ["setting", "driver", "variant", "runs", "windows", "windows_plan_differs", "windows_liveness_error",
@@ -210,7 +225,7 @@ def analyze_s2(runs):
             "fbp_calls_ratio", "t_window_ratio", "t_window_lo", "t_window_hi",
             "h_end_sum_diff", "h_end_runs_better", "h_end_runs_worse", "n_forced_diff"]
     say(eff[cols].round(4).to_markdown(index=False))
-    act = pd.DataFrame(act); act.to_csv(os.path.join(OUT, "s2_windows_by_activity.csv"), index=False)
+    act = pd.DataFrame(act); act.to_csv(os.path.join(OUT, f"s2_windows_by_activity{sfx}.csv"), index=False)
     a = act.groupby(["setting", "driver", "restoration_acted"]).sum(numeric_only=True)
     for m in ("candidate_evals", "candidate_list_builds", "t_window"):
         a[f"{m}_ratio(restore/orig)"] = a[f"{m}_restore"] / a[f"{m}_orig"]
@@ -293,9 +308,12 @@ def figures(eff, s3):
             m, lo, hi = r[f"{metric}_ratio"], r[f"{metric}_lo"], r[f"{metric}_hi"]
             ax.plot([lo, hi], [i, i], color=COLOR[v], lw=2, solid_capstyle="round")
             ax.plot(m, i, "o", ms=8, color=COLOR[v], mec="white", mew=2)
-            ax.text(hi, i + 0.28, f"{m:.3f}", fontsize=8, color="#333333", ha="right")
+            ax.text(hi, i, f"  {m:.3f}", fontsize=8, color="#333333", ha="left", va="center")
             labels.append(lab)
         ax.axvline(1.0, color="#9c9c9c", lw=1, ls="--")
+        lo_all = min([r[f"{metric}_lo"] for _, _, r in rows] + [1.0]); hi_all = max([r[f"{metric}_hi"] for _, _, r in rows] + [1.0])
+        pad = (hi_all - lo_all) * 0.08 + 1e-3
+        ax.set_xlim(lo_all - pad, hi_all + pad * 2.5)
         ax.set_yticks(range(len(labels))); ax.set_yticklabels(labels); ax.invert_yaxis()
         ax.set_title(title, fontsize=10, loc="left"); ax.grid(axis="x", color="#eeeeee")
 
@@ -303,15 +321,15 @@ def figures(eff, s3):
         for B in sorted(eff.setting.unique()):
             e = eff[eff.setting == B]
             fig, axes = plt.subplots(1, 3, figsize=(13, 0.55 * max(3, len(e)) + 1.6), sharey=True)
-            rows = [(f"{LABEL[r.variant]}\n(driver: {r.driver})", r.variant, r) for r in e.itertuples(index=False)
-                    for r in [r._asdict()]]
-            rows = [(lab, v, r) for lab, v, r in rows]
+            rows = [(f"{LABEL[r['variant']]}\n(driver: {LABEL[r['driver']].split(' (')[0]})", r["variant"], r)
+                    for r in e.to_dict("records")]
             for ax, (m, t) in zip(axes, [("candidate_evals", "Candidate evaluations"),
                                          ("candidate_list_builds", "Candidate-list builds"),
                                          ("t_window", "Window wall time (parallel load; indicative)")]):
                 dotplot(ax, rows, m, t)
-                ax.set_xlabel("ratio vs original on identical window inputs (1 = no change)")
-            fig.suptitle(f"S2 paired-window effort, {SETTING[B]}", x=0.01, ha="left", fontsize=11)
+                ax.set_xlabel("ratio vs original (1 = no change)")
+            fig.suptitle(f"S2 paired-window effort on identical window inputs, {SETTING[B]} "
+                         "(geometric mean over runs, 95% bootstrap CI)", x=0.01, ha="left", fontsize=11)
             fig.tight_layout(); fig.savefig(os.path.join(FIG, f"s2_paired_effort_b{B}.png"), dpi=150); plt.close(fig)
     if s3 is not None and len(s3):
         fig, axes = plt.subplots(1, 2, figsize=(11, 3.2), sharey=True)
@@ -331,6 +349,9 @@ if __name__ == "__main__":
     runs = load_s2()
     if runs:
         eff, _ = analyze_s2(runs)
+    runs1 = load_s2("_v1cascade")
+    if runs1:
+        analyze_s2(runs1, label=" -- ARCHIVED v1 cascade policy (R0-R4)")
     s3 = analyze_s3(s1)
     figures(eff, s3)
     open(os.path.join(OUT, "analysis_output.md"), "w").write("\n".join(lines) + "\n")

@@ -1,0 +1,1 @@
+{"tag": "drv-orig__random-32-32-20_s1_n150_b1_seed0", "driver": "orig", "map": "random-32-32-20.map", "scen": "random-32-32-20-random-1.scen", "agentNum": 150, "seed": 0, "max_bump_agents": 1, "windows": 79, "error": null, "wall": 10.148245980999945, "success": true, "flowtime": 6217, "makespan": 79, "agents_at_goal": 150}

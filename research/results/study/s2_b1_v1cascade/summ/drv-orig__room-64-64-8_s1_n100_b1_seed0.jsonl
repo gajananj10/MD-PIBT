@@ -1,0 +1,1 @@
+{"tag": "drv-orig__room-64-64-8_s1_n100_b1_seed0", "driver": "orig", "map": "room-64-64-8.map", "scen": "room-64-64-8-random-1.scen", "agentNum": 100, "seed": 0, "max_bump_agents": 1, "windows": 133, "error": null, "wall": 10.973726390000138, "success": true, "flowtime": 7616, "makespan": 133, "agents_at_goal": 100}

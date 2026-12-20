@@ -1,0 +1,8 @@
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "orig", "gc": "gcon", "t_simulate": 3.786, "gc_time": 0.012, "gc_collections": 71, "flowtime": 10115}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "orig", "gc": "gcoff", "t_simulate": 3.844, "gc_time": 0.0, "gc_collections": 0, "flowtime": 10115}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "selnone", "gc": "gcon", "t_simulate": 3.835, "gc_time": 0.012, "gc_collections": 71, "flowtime": 10115}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "selnone", "gc": "gcoff", "t_simulate": 3.81, "gc_time": 0.0, "gc_collections": 0, "flowtime": 10115}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "cache", "gc": "gcon", "t_simulate": 4.103, "gc_time": 0.31, "gc_collections": 1479, "flowtime": 10115}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "cache", "gc": "gcoff", "t_simulate": 3.882, "gc_time": 0.0, "gc_collections": 0, "flowtime": 10115}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "restore", "gc": "gcon", "t_simulate": 4.15, "gc_time": 0.011, "gc_collections": 67, "flowtime": 9851}
+{"cfg": "random-32-32-20:1:200", "B": 1000, "variant": "restore", "gc": "gcoff", "t_simulate": 4.207, "gc_time": 0.0, "gc_collections": 0, "flowtime": 9851}
