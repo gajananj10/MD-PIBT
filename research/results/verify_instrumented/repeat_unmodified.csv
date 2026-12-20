@@ -1,0 +1,2 @@
+mapFile,scenFile,agentNum,seed,maxSteps,window_size,max_replans,commit_steps,max_bump_agents,find_path_strat,allow_replan_l2h,parent_selection_strat,success,is_valid,total_cost,makespan,num_agents_at_goal,runtime,max_active_forced_wait_count,max_active_forced_wait_prop,avg_wait_prop
+../maps/small/maps/random-32-32-20.map,../maps/small/mapf-scen-random/random-32-32-20-random-1.scen,150,0,2x,3,100,1,1,EPIBT,True,10,True,True,6214,68,150,1.6801636219024658,0,0.0,0.06872549019607843

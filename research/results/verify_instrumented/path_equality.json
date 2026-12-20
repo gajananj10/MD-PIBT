@@ -1,0 +1,242 @@
+[
+ {
+  "config": "random-32-32-20_s1_n100_seed0",
+  "shape_base": [
+   58,
+   100,
+   2
+  ],
+  "shape_instr": [
+   58,
+   100,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s1_n150_seed0",
+  "shape_base": [
+   69,
+   150,
+   2
+  ],
+  "shape_instr": [
+   69,
+   150,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s1_n200_seed0",
+  "shape_base": [
+   84,
+   200,
+   2
+  ],
+  "shape_instr": [
+   84,
+   200,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s1_n50_seed0",
+  "shape_base": [
+   53,
+   50,
+   2
+  ],
+  "shape_instr": [
+   53,
+   50,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s2_n100_seed0",
+  "shape_base": [
+   64,
+   100,
+   2
+  ],
+  "shape_instr": [
+   64,
+   100,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s2_n150_seed0",
+  "shape_base": [
+   83,
+   150,
+   2
+  ],
+  "shape_instr": [
+   83,
+   150,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s2_n200_seed0",
+  "shape_base": [
+   70,
+   200,
+   2
+  ],
+  "shape_instr": [
+   70,
+   200,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s2_n50_seed0",
+  "shape_base": [
+   61,
+   50,
+   2
+  ],
+  "shape_instr": [
+   61,
+   50,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s3_n100_seed0",
+  "shape_base": [
+   58,
+   100,
+   2
+  ],
+  "shape_instr": [
+   58,
+   100,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s3_n150_seed0",
+  "shape_base": [
+   73,
+   150,
+   2
+  ],
+  "shape_instr": [
+   73,
+   150,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s3_n200_seed0",
+  "shape_base": [
+   113,
+   200,
+   2
+  ],
+  "shape_instr": [
+   113,
+   200,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "random-32-32-20_s3_n50_seed0",
+  "shape_base": [
+   50,
+   50,
+   2
+  ],
+  "shape_instr": [
+   50,
+   50,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "warehouse-10-20-10-2-1_s1_n100_seed0",
+  "shape_base": [
+   215,
+   100,
+   2
+  ],
+  "shape_instr": [
+   215,
+   100,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "warehouse-10-20-10-2-1_s1_n200_seed0",
+  "shape_base": [
+   397,
+   200,
+   2
+  ],
+  "shape_instr": [
+   397,
+   200,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "warehouse-10-20-10-2-1_s2_n100_seed0",
+  "shape_base": [
+   389,
+   100,
+   2
+  ],
+  "shape_instr": [
+   389,
+   100,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ },
+ {
+  "config": "warehouse-10-20-10-2-1_s2_n200_seed0",
+  "shape_base": [
+   389,
+   200,
+   2
+  ],
+  "shape_instr": [
+   389,
+   200,
+   2
+  ],
+  "identical": true,
+  "dtype_equal": true
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "config": "random-32-32-20_s1_n150_b1000_seed0",
+  "identical": true,
+  "T_ref": 97,
+  "T_other": 97
+ },
+ {
+  "config": "random-32-32-20_s1_n200_b1000_seed0",
+  "identical": true,
+  "T_ref": 89,
+  "T_other": 89
+ },
+ {
+  "config": "random-32-32-20_s2_n150_b1000_seed0",
+  "identical": true,
+  "T_ref": 69,
+  "T_other": 69
+ },
+ {
+  "config": "random-32-32-20_s2_n200_b1000_seed0",
+  "identical": true,
+  "T_ref": 95,
+  "T_other": 95
+ },
+ {
+  "config": "random-32-32-20_s3_n150_b1000_seed0",
+  "identical": true,
+  "T_ref": 85,
+  "T_other": 85
+ },
+ {
+  "config": "random-32-32-20_s3_n200_b1000_seed0",
+  "identical": true,
+  "T_ref": 83,
+  "T_other": 83
+ },
+ {
+  "config": "warehouse-10-20-10-2-1_s1_n100_b1000_seed0",
+  "identical": true,
+  "T_ref": 397,
+  "T_other": 397
+ },
+ {
+  "config": "warehouse-10-20-10-2-1_s1_n200_b1000_seed0",
+  "identical": true,
+  "T_ref": 397,
+  "T_other": 397
+ }
+]

@@ -1,0 +1,41 @@
+/home/user/MD-PIBT/research/tools/aggregate.py:20: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  d = d[~d.crashed].fillna(0)
+variant                       cacheC   cascadeC cascadeCacheC independentC      origC
+success                            4          5             5            4          4
+valid                              8          8             8            6          8
+flowtime                     88523.0    90207.0       90207.0      50891.0    88523.0
+makespan                      1304.0     1285.0        1285.0        783.0     1304.0
+agents_at_goal                1339.0     1338.0        1338.0        947.0     1339.0
+forced_wait_agent_windows          6          3             3            4          6
+fallbacks                        6.0        3.0           3.0          4.0        6.0
+replan_requests                 3737       2885          2885         1877       3737
+invalidated_agents              5605       4357          4357         2806       5605
+invalidated_planned              593        570           570          373        593
+preserved_plans                  0.0      468.0         468.0        322.0        0.0
+stashed                          0.0      570.0         570.0        373.0        0.0
+candidate_list_builds         208800     213682        206000       110850     217774
+candidate_list_rebuilds          0.0     7682.0           0.0       5250.0     8974.0
+cache_hits                    8974.0        0.0        7682.0          0.0        0.0
+candidate_evals               686436     638034        638034       372179     686436
+bump_checks                   217774     213682        213682       110851     217774
+restore_checks                   0.0      539.0         539.0        373.0        0.0
+collision_checks_total        904210     852255        852255       483403     904210
+fbp_calls                     221517     216570        216570       112732     221517
+cleanup_node_ops                9348       7245          7245         4688       9348
+t_enumerate                 27.25497  21.895152     25.924213     11.51097  23.674103
+t_find_best_path            14.00176  13.011322     13.437742     6.009889  14.208193
+t_restore                        0.0    0.01382      0.009674     0.006311        0.0
+t_winPIBTPro               47.016019  39.404565     44.697384    19.858933  42.362108
+success_completed                  4          5             5            4          4
+n_completed                        8          8             8            6          8
+n_crashed                          0          0             0            2          0
+n_valid                            8          8             8            6          8
+
+Geometric-mean paired ratio vs origC
+                         cacheC  cascadeC  cascadeCacheC  independentC
+candidate_evals        1.000000  0.926737       0.926737      0.918255
+candidate_list_builds  0.942431  0.967456       0.916602      0.937594
+fbp_calls              1.000000  0.964896       0.964896      0.936098
+flowtime               1.000000  1.012515       1.012515      1.001016
+makespan               1.000000  0.972593       0.972593      0.940644
+t_winPIBTPro           1.104685  0.930149       1.046344      0.909115

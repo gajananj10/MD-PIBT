@@ -1,0 +1,27 @@
+sel_none vs orig: identical full paths 16/16
+cacheC vs origC: identical full paths 16/16
+sel_none vs orig: identical full paths 8/8
+cacheC vs origC: identical full paths 8/8
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/pilot_controlled_b1000_seed0/paths/independentC__random-32-32-20_s2_n200_b1000_seed0.npy'
+Traceback (most recent call last):
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 119, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/MD-PIBT/research/tools/validate_solution.py", line 108, in main
+    paths = np.load(a.paths)
+  File "/home/user/venv-mdpibt/lib/python3.13/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/pilot_controlled_b1000_seed0/paths/independentC__warehouse-10-20-10-2-1_s1_n200_b1000_seed0.npy'
+valid solutions: 134 / 136
+runs with errors: 2
+done
