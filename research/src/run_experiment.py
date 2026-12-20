@@ -58,6 +58,30 @@ def build(args):
     stats = instrumentation.Stats()
     if args.tiebreak == "controlled":
         apply_controlled_tiebreak(M, stats, args.seed)
+    if args.no_instrument:
+        # Timing mode: no counters on upstream functions. Only a window counter (needed by the
+        # controlled tie-break) wraps winPIBTPro, identically for every algorithm.
+        inner = M.winPIBTPro
+        if args.algo == "selective":
+            import selective_mdpibt
+            inner = selective_mdpibt.make_winPIBTPro(
+                M, selective_mdpibt.Config(restore=args.restore, cache=args.cache), stats)
+
+        def winPIBTPro(*a, **k):
+            stats.window_idx += 1
+            return inner(*a, **k)
+        M.winPIBTPro = winPIBTPro
+        orig_sim = M.simulate
+
+        def simulate(*a, **k):
+            t0, c0 = time.perf_counter(), time.process_time()
+            r = orig_sim(*a, **k)
+            stats.t["t_simulate"] += time.perf_counter() - t0
+            stats.t["cpu_simulate"] += time.process_time() - c0
+            stats.result = r
+            return r
+        M.simulate = simulate
+        return M, stats
     instrumentation.instrument(M, stats)
     if args.algo == "selective":
         import selective_mdpibt
@@ -75,6 +99,8 @@ def main(argv=None):
     p.add_argument("--cache", type=lambda x: str(x).lower() == "true", default=False)
     p.add_argument("--tiebreak", default="global", choices=["global", "controlled"])
     p.add_argument("--tag", default="")
+    p.add_argument("--no-instrument", dest="no_instrument", action="store_true",
+                   help="timing mode: no counters (only upstream CSV runtime + process CPU time)")
     p.add_argument("--metricsJSONL", required=True)
     # upstream arguments (same names / defaults as MDPIBT.py)
     p.add_argument("--mapFile", required=True)
@@ -101,12 +127,14 @@ def main(argv=None):
 
     M, stats = build(args)
     t0 = time.perf_counter()
+    c0 = time.process_time()
     error = None
     try:
         M.main(args)
     except Exception as e:  # recorded, never hidden
         error = f"{type(e).__name__}: {e}"
     wall = time.perf_counter() - t0
+    cpu = time.process_time() - c0
     res = getattr(stats, "result", None)
     out = {
         "tag": args.tag, "algo": args.algo, "restore": args.restore if args.algo == "selective" else "n/a",
@@ -116,7 +144,8 @@ def main(argv=None):
         "window_size": args.window_size, "max_replans": args.max_replans,
         "max_bump_agents": args.max_bump_agents, "find_path_strat": args.find_path_strat,
         "parent_selection_strat": args.parent_selection_strat,
-        "error": error, "wall_main": round(wall, 6),
+        "error": error, "wall_main": round(wall, 6), "cpu_main": round(cpu, 6),
+        "instrumented": not args.no_instrument,
     }
     if res is not None:
         _, cost, makespan, at_goal, success, mfw, mfwp = res
