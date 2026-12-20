@@ -1,0 +1,29 @@
+Stage 9 campaign started 2026-12-20T17:26:47+00:00
+git HEAD (code below not yet committed at launch): d9515784cee2723bcfaba297ef51fb621e2e1ecd
+98a2937dcd46737e0745c2076c0b6dc7f2eed9d5c3c454d26b15dac64016ae5e  src/diag_hooks.py
+fb54e74c5642f1d5f836af50a83fd02fd127838073d3c44b76f7d41bb870ffcf  src/run_diagnostics.py
+c03931a6dd2c1552504c1baec50f2ac56d998c76215145bff739233b3551fd1a  tools/validate_large.py
+d2a4d711d892dee302422be6d85d5fa40948eb387a4e4d0151f29084b0e4dbf9  tools/validate_solution.py
+b6ab6bda3407dd8c41828f06e4d5d003b9b93ccf5ace15e4e8a08dcf86a14d59  scripts/stage9_all.sh
+8287372c1b8edb838a7d4a4fb1bfe9cf113a5c9054af78116b57822eaa178f7c  scripts/stage9_config.sh
+70fcb84333092be54b3b6513d3d1815eb36f912c22627e9a35024e8f6537b6f6  scripts/stage9_run.sh
+b6087b1c679baffeb760c2b198293d4ba561a2ed3ad70b9487a577922eb1a11e  ../oneshot/MD-PIBT/MDPIBT.py
+21fbe1f56a6dd38bc98477c771a2f3b2ed62af342a0164db879f4ab5df049c44  ../oneshot/MDPIBT_bigagents/multi_size_MDPIBT.py
+python 3.13.18 numpy 2.5.5
+4
+
+--- Post-campaign notes (added at commit time) ---
+Campaign finished 2026-12-20; 1,332 runs (plain/waste/parent x small 300 + large 144 each), 0 errors.
+Interpreter for runs and tests: /home/user/venv-mdpibt/bin/python (Python 3.13.18, numpy 2.5.5); 59/59 tests pass.
+Operational events (no effect on results; all solutions re-verified by hash equality with plain runs):
+ * The first background task hit the 2-hour limit and was stopped during the large-agent waste/parent phase.
+   It was relaunched; stage9_run.sh skips configurations whose parts/*.jsonl already exist. The run that was
+   in progress at the stop had its partial events file deleted and was executed again from scratch.
+ * The last large/parent configuration (maze-128-128-10 s2 n208) was slow (B=1 > 28 min). Its B=1000/16/8/4
+   runs were executed in parallel by scripts/stage9_tail_runner.sh (copied verbatim from the session scratchpad).
+   That script uses the unmodified 'one' job body from stage9_run.sh, minus its skip line.
+ * Solution .npy matrices were deleted after validation and sha256 hashing (parts/*.sha256, parts/*valid.json).
+Post-campaign changes to analysis code only: tools/analyze_stage9.py gained --figures and --per-map
+(waste_per_map.csv). src/diag_hooks.py and src/run_diagnostics.py are byte-identical to the launch SHAs above.
+Report: research/08_STAGE9_diagnostics_report.md (the diag_hooks.py docstring line 9 refers to it as
+"08_STAGE9_report.md"; same document).

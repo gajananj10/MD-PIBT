@@ -1,0 +1,14 @@
+2026-12-20T17:26:42+00:00 start small none
+2026-12-20T17:39:02+00:00 done small none
+2026-12-20T17:39:02+00:00 start small waste
+2026-12-20T17:55:08+00:00 done small waste
+2026-12-20T17:55:08+00:00 start small parent
+2026-12-20T18:08:54+00:00 done small parent
+2026-12-20T18:08:54+00:00 start large none
+2026-12-20T18:35:22+00:00 done large none
+2026-12-20T18:35:22+00:00 start large waste
+2026-12-20T19:10:16+00:00 relaunch (previous background task stopped before its time limit; completed parts kept, the interrupted run redone)
+2026-12-20T19:10:16+00:00 start large waste
+2026-12-20T19:16:45+00:00 done large waste
+2026-12-20T19:16:45+00:00 start large parent
+2026-12-20T20:01:03+00:00 done large parent

@@ -1,0 +1,5 @@
+Loaded map with size: (32, 32)
+Loading heuristic database: heuristics/random-32-32-20_heuristics.npz
+  0%|          | 0/96 [00:00<?, ?it/s]  8%|▊         | 8/96 [00:00<00:01, 72.25it/s] 17%|█▋        | 16/96 [00:00<00:01, 62.17it/s] 24%|██▍       | 23/96 [00:00<00:01, 57.83it/s] 30%|███       | 29/96 [00:00<00:01, 56.74it/s] 38%|███▊      | 36/96 [00:00<00:01, 57.89it/s] 44%|████▍     | 42/96 [00:00<00:01, 49.89it/s] 51%|█████     | 49/96 [00:00<00:00, 53.85it/s] 57%|█████▋    | 55/96 [00:01<00:00, 48.35it/s] 65%|██████▍   | 62/96 [00:01<00:00, 52.36it/s] 68%|██████▊   | 65/96 [00:01<00:00, 54.62it/s]
+Success: True, Valid: True, Cost: 3641, Makespan: 64, Agents at Goal: 100/100, Time: 1.20
+Wait Analysis -> Forced Wait Prop: 0.0000, Avg Traffic Wait: 0.0555
