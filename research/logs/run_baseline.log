@@ -1,0 +1,17 @@
+random-32-32-20_s1_n50_seed0: Success: True, Valid: True, Cost: 1565, Makespan: 52, Agents at Goal: 50/50, Time: 0.36
+random-32-32-20_s2_n50_seed0: Success: True, Valid: True, Cost: 1454, Makespan: 60, Agents at Goal: 50/50, Time: 0.47
+random-32-32-20_s3_n50_seed0: Success: True, Valid: True, Cost: 1459, Makespan: 49, Agents at Goal: 50/50, Time: 0.33
+random-32-32-20_s1_n100_seed0: Success: True, Valid: True, Cost: 3410, Makespan: 57, Agents at Goal: 100/100, Time: 0.83
+random-32-32-20_s2_n100_seed0: Success: True, Valid: True, Cost: 3502, Makespan: 63, Agents at Goal: 100/100, Time: 1.04
+random-32-32-20_s3_n100_seed0: Success: True, Valid: True, Cost: 3236, Makespan: 57, Agents at Goal: 100/100, Time: 0.87
+random-32-32-20_s1_n150_seed0: Success: True, Valid: True, Cost: 6214, Makespan: 68, Agents at Goal: 150/150, Time: 1.70
+random-32-32-20_s2_n150_seed0: Success: True, Valid: True, Cost: 5964, Makespan: 82, Agents at Goal: 150/150, Time: 2.01
+random-32-32-20_s3_n150_seed0: Success: True, Valid: True, Cost: 5846, Makespan: 72, Agents at Goal: 150/150, Time: 1.78
+random-32-32-20_s1_n200_seed0: Success: True, Valid: True, Cost: 9579, Makespan: 83, Agents at Goal: 200/200, Time: 3.23
+random-32-32-20_s2_n200_seed0: Success: True, Valid: True, Cost: 8750, Makespan: 69, Agents at Goal: 200/200, Time: 2.48
+random-32-32-20_s3_n200_seed0: Success: False, Valid: True, Cost: 9745, Makespan: 112, Agents at Goal: 197/200, Time: 4.07
+warehouse-10-20-10-2-1_s1_n100_seed0: Success: True, Valid: True, Cost: 11443, Makespan: 214, Agents at Goal: 100/100, Time: 2.81
+warehouse-10-20-10-2-1_s2_n100_seed0: Success: False, Valid: True, Cost: 12152, Makespan: 388, Agents at Goal: 99/100, Time: 5.31
+warehouse-10-20-10-2-1_s1_n200_seed0: Success: False, Valid: True, Cost: 26596, Makespan: 396, Agents at Goal: 190/200, Time: 13.41
+warehouse-10-20-10-2-1_s2_n200_seed0: Success: False, Valid: True, Cost: 24834, Makespan: 388, Agents at Goal: 197/200, Time: 14.02
+random-32-32-20_s1_n150_seed0: Success: True, Valid: True, Cost: 6214, Makespan: 68, Agents at Goal: 150/150, Time: 2.12

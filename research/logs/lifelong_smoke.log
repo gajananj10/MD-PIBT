@@ -1,0 +1,659 @@
+*** Loading map ***
+[2026-12-20 09:47:06.393] [Planner] [info] Task type: FREE_TO_FREE
+Map size: 32x32 with 819 free locations.
+Done! (0 s)
+[2026-12-20 09:47:06.393] [Planner] [info] *** PreProcessing map ***
+[2026-12-20 09:47:06.628] [Planner] [info] Saving heuristics table to maps/heuristics/random-32-32-20.map_heuristics_table.txt
+[2026-12-20 09:47:06.640] [Planner] [info] Done preprocessing! (0 s)
+*** Simulating 3 ***
+not find log file:output/paths.txt
+Randomly generating initial start locations
+[2026-12-20 09:47:06.640] [Planner] [info] ############## Timestep 0 ##############
+[2026-12-20 09:47:06.646] [Planner] [info] MDPIBT: Succeed, runtime: 0.005, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.646] [Planner] [info] Agent 150 finish task at 1023 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.646] [Planner] [info] Agent 81 finish task at 878 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.646] [Planner] [info] Agent 136 finish task at 582 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.646] [Planner] [info] Agent 175 finish task at 379 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.646] [Planner] [info] 4 tasks has been finished at timestep 0
+[2026-12-20 09:47:06.646] [Planner] [info] ############## Timestep 3 ##############
+[2026-12-20 09:47:06.651] [Planner] [info] MDPIBT: Succeed, runtime: 0.005, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 145 finish task at 741 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 189 finish task at 685 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 47 finish task at 751 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 55 finish task at 444 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 183 finish task at 360 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 10 finish task at 222 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] Agent 149 finish task at 390 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.652] [Planner] [info] 7 tasks has been finished at timestep 3
+[2026-12-20 09:47:06.652] [Planner] [info] ############## Timestep 6 ##############
+[2026-12-20 09:47:06.657] [Planner] [info] MDPIBT: Succeed, runtime: 0.005, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 38 finish task at 416 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 0 finish task at 433 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 6 finish task at 153 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 32 finish task at 274 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 61 finish task at 885 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 104 finish task at 85 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] Agent 105 finish task at 429 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.658] [Planner] [info] 7 tasks has been finished at timestep 6
+[2026-12-20 09:47:06.658] [Planner] [info] ############## Timestep 9 ##############
+[2026-12-20 09:47:06.664] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 21 finish task at 389 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 53 finish task at 882 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 144 finish task at 192 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 5 finish task at 629 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 52 finish task at 42 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 77 finish task at 805 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 183 finish task at 486 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 193 finish task at 456 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 199 finish task at 548 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 65 finish task at 918 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] Agent 87 finish task at 121 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.664] [Planner] [info] 11 tasks has been finished at timestep 9
+[2026-12-20 09:47:06.664] [Planner] [info] ############## Timestep 12 ##############
+[2026-12-20 09:47:06.675] [Planner] [info] MDPIBT: Succeed, runtime: 0.010, remove dependency time: 0.001, path generation time: 0.004
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 4 finish task at 369 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 24 finish task at 368 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 196 finish task at 753 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 1 finish task at 494 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 22 finish task at 45 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 50 finish task at 168 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 55 finish task at 633 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 18 finish task at 810 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 35 finish task at 572 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 36 finish task at 620 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 92 finish task at 806 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] Agent 152 finish task at 195 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.675] [Planner] [info] 12 tasks has been finished at timestep 12
+[2026-12-20 09:47:06.675] [Planner] [info] ############## Timestep 15 ##############
+[2026-12-20 09:47:06.693] [Planner] [info] MDPIBT: Succeed, runtime: 0.017, remove dependency time: 0.001, path generation time: 0.004
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 54 finish task at 687 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 115 finish task at 905 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 127 finish task at 301 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 56 finish task at 684 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 60 finish task at 506 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 128 finish task at 756 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 20 finish task at 713 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 107 finish task at 133 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] Agent 140 finish task at 970 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.693] [Planner] [info] 9 tasks has been finished at timestep 15
+[2026-12-20 09:47:06.693] [Planner] [info] ############## Timestep 18 ##############
+[2026-12-20 09:47:06.702] [Planner] [info] MDPIBT: Succeed, runtime: 0.009, remove dependency time: 0.000, path generation time: 0.005
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 71 finish task at 475 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 110 finish task at 216 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 149 finish task at 523 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 155 finish task at 631 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 195 finish task at 360 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 29 finish task at 264 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 37 finish task at 42 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 43 finish task at 294 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 48 finish task at 465 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 143 finish task at 116 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 144 finish task at 357 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 163 finish task at 612 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 123 finish task at 140 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 161 finish task at 672 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 165 finish task at 715 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 169 finish task at 385 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 174 finish task at 291 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] Agent 190 finish task at 764 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.702] [Planner] [info] 18 tasks has been finished at timestep 18
+[2026-12-20 09:47:06.702] [Planner] [info] ############## Timestep 21 ##############
+[2026-12-20 09:47:06.718] [Planner] [info] MDPIBT: Succeed, runtime: 0.015, remove dependency time: 0.001, path generation time: 0.007
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 47 finish task at 645 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 85 finish task at 168 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 88 finish task at 70 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 100 finish task at 883 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 147 finish task at 464 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 156 finish task at 204 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 14 finish task at 28 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 17 finish task at 691 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 49 finish task at 873 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 66 finish task at 344 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 114 finish task at 483 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 126 finish task at 48 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 146 finish task at 531 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 181 finish task at 478 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 6 finish task at 77 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 11 finish task at 241 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 15 finish task at 462 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 74 finish task at 288 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 114 finish task at 484 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 117 finish task at 761 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] Agent 159 finish task at 393 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.718] [Planner] [info] 21 tasks has been finished at timestep 21
+[2026-12-20 09:47:06.718] [Planner] [info] ############## Timestep 24 ##############
+[2026-12-20 09:47:06.728] [Planner] [info] MDPIBT: Succeed, runtime: 0.009, remove dependency time: 0.000, path generation time: 0.006
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 40 finish task at 244 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 86 finish task at 530 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 155 finish task at 571 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 194 finish task at 887 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 62 finish task at 944 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 73 finish task at 416 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 80 finish task at 936 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 96 finish task at 584 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 119 finish task at 635 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 0 finish task at 455 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 92 finish task at 750 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 141 finish task at 134 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 167 finish task at 291 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 187 finish task at 490 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] Agent 189 finish task at 340 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.729] [Planner] [info] 15 tasks has been finished at timestep 24
+[2026-12-20 09:47:06.729] [Planner] [info] ############## Timestep 27 ##############
+[2026-12-20 09:47:06.740] [Planner] [info] MDPIBT: Succeed, runtime: 0.011, remove dependency time: 0.000, path generation time: 0.006
+[2026-12-20 09:47:06.740] [Planner] [info] Agent 9 finish task at 149 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.740] [Planner] [info] Agent 120 finish task at 269 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.740] [Planner] [info] Agent 153 finish task at 936 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.740] [Planner] [info] Agent 184 finish task at 283 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.740] [Planner] [info] Agent 20 finish task at 801 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 23 finish task at 437 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 38 finish task at 139 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 43 finish task at 486 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 84 finish task at 778 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 138 finish task at 419 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 182 finish task at 80 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 39 finish task at 3 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 68 finish task at 731 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 82 finish task at 577 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 109 finish task at 209 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 151 finish task at 581 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] Agent 187 finish task at 524 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.741] [Planner] [info] 17 tasks has been finished at timestep 27
+[2026-12-20 09:47:06.741] [Planner] [info] ############## Timestep 30 ##############
+[2026-12-20 09:47:06.754] [Planner] [info] MDPIBT: Succeed, runtime: 0.013, remove dependency time: 0.001, path generation time: 0.006
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 4 finish task at 445 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 10 finish task at 302 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 53 finish task at 613 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 105 finish task at 153 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 197 finish task at 1018 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 34 finish task at 719 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 78 finish task at 909 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 142 finish task at 42 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.754] [Planner] [info] Agent 159 finish task at 323 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 42 finish task at 61 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 57 finish task at 460 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 76 finish task at 680 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 81 finish task at 504 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 84 finish task at 712 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 106 finish task at 98 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 108 finish task at 1 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 135 finish task at 345 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] Agent 158 finish task at 344 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.755] [Planner] [info] 18 tasks has been finished at timestep 30
+[2026-12-20 09:47:06.755] [Planner] [info] ############## Timestep 33 ##############
+[2026-12-20 09:47:06.765] [Planner] [info] MDPIBT: Succeed, runtime: 0.010, remove dependency time: 0.000, path generation time: 0.006
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 17 finish task at 504 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 30 finish task at 411 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 72 finish task at 498 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 79 finish task at 249 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 114 finish task at 421 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 24 finish task at 635 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 61 finish task at 677 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 83 finish task at 111 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 85 finish task at 424 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 154 finish task at 423 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 191 finish task at 745 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 5 finish task at 504 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] Agent 131 finish task at 581 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.765] [Planner] [info] 13 tasks has been finished at timestep 33
+[2026-12-20 09:47:06.765] [Planner] [info] ############## Timestep 36 ##############
+[2026-12-20 09:47:06.782] [Planner] [info] MDPIBT: Succeed, runtime: 0.016, remove dependency time: 0.001, path generation time: 0.008
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 65 finish task at 868 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 82 finish task at 768 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 123 finish task at 213 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 132 finish task at 747 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 1 finish task at 353 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 13 finish task at 0 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 87 finish task at 701 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 117 finish task at 883 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 133 finish task at 550 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 146 finish task at 659 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 150 finish task at 835 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 2 finish task at 590 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 10 finish task at 273 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 25 finish task at 603 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 32 finish task at 289 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 35 finish task at 176 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 51 finish task at 844 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 103 finish task at 707 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] Agent 177 finish task at 732 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.782] [Planner] [info] 19 tasks has been finished at timestep 36
+[2026-12-20 09:47:06.782] [Planner] [info] ############## Timestep 39 ##############
+[2026-12-20 09:47:06.789] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.005
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 9 finish task at 172 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 29 finish task at 496 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 89 finish task at 617 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 94 finish task at 80 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 125 finish task at 1019 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 137 finish task at 555 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 173 finish task at 901 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 6 finish task at 340 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 17 finish task at 443 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 26 finish task at 128 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 69 finish task at 414 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 84 finish task at 739 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 197 finish task at 824 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 0 finish task at 102 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 15 finish task at 172 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 59 finish task at 109 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 110 finish task at 639 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 123 finish task at 177 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 139 finish task at 1008 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] Agent 158 finish task at 122 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.789] [Planner] [info] 20 tasks has been finished at timestep 39
+[2026-12-20 09:47:06.789] [Planner] [info] ############## Timestep 42 ##############
+[2026-12-20 09:47:06.797] [Planner] [info] MDPIBT: Succeed, runtime: 0.008, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 56 finish task at 561 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 62 finish task at 742 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 70 finish task at 751 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 116 finish task at 393 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 194 finish task at 722 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 19 finish task at 585 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 27 finish task at 228 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 36 finish task at 137 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 55 finish task at 908 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 63 finish task at 220 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 66 finish task at 13 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 75 finish task at 914 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 78 finish task at 778 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 7 finish task at 274 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 67 finish task at 56 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 115 finish task at 389 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 127 finish task at 378 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] Agent 199 finish task at 757 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.797] [Planner] [info] 18 tasks has been finished at timestep 42
+[2026-12-20 09:47:06.797] [Planner] [info] ############## Timestep 45 ##############
+[2026-12-20 09:47:06.805] [Planner] [info] MDPIBT: Succeed, runtime: 0.008, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 64 finish task at 252 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 77 finish task at 988 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 90 finish task at 487 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 108 finish task at 138 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 136 finish task at 49 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 176 finish task at 433 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 18 finish task at 389 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 21 finish task at 60 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 28 finish task at 829 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 39 finish task at 113 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 54 finish task at 990 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 58 finish task at 797 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 62 finish task at 837 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 81 finish task at 283 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 98 finish task at 541 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 122 finish task at 784 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 170 finish task at 148 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 52 finish task at 713 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 53 finish task at 930 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 79 finish task at 566 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 129 finish task at 40 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] Agent 188 finish task at 524 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.805] [Planner] [info] 22 tasks has been finished at timestep 45
+[2026-12-20 09:47:06.805] [Planner] [info] ############## Timestep 48 ##############
+[2026-12-20 09:47:06.815] [Planner] [info] MDPIBT: Succeed, runtime: 0.010, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 60 finish task at 13 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 69 finish task at 251 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 97 finish task at 660 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 155 finish task at 914 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 2 finish task at 469 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 124 finish task at 534 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 147 finish task at 855 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 149 finish task at 168 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 157 finish task at 327 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 169 finish task at 82 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 193 finish task at 27 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 11 finish task at 321 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 85 finish task at 687 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 133 finish task at 809 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 173 finish task at 964 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 186 finish task at 209 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] Agent 189 finish task at 854 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.815] [Planner] [info] 17 tasks has been finished at timestep 48
+[2026-12-20 09:47:06.815] [Planner] [info] ############## Timestep 51 ##############
+[2026-12-20 09:47:06.825] [Planner] [info] MDPIBT: Succeed, runtime: 0.009, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 3 finish task at 632 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 8 finish task at 813 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 9 finish task at 15 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 12 finish task at 477 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 44 finish task at 1013 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 46 finish task at 479 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 61 finish task at 1003 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 107 finish task at 838 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 121 finish task at 955 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 163 finish task at 818 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 48 finish task at 68 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 111 finish task at 512 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 138 finish task at 144 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 5 finish task at 528 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 13 finish task at 138 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 24 finish task at 248 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 38 finish task at 156 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 65 finish task at 817 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] Agent 127 finish task at 214 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.825] [Planner] [info] 19 tasks has been finished at timestep 51
+[2026-12-20 09:47:06.825] [Planner] [info] ############## Timestep 54 ##############
+[2026-12-20 09:47:06.847] [Planner] [info] MDPIBT: Succeed, runtime: 0.021, remove dependency time: 0.002, path generation time: 0.004
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 76 finish task at 1012 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 80 finish task at 627 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 102 finish task at 531 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 126 finish task at 548 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 156 finish task at 801 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 158 finish task at 345 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 195 finish task at 432 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 47 finish task at 236 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 51 finish task at 889 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 60 finish task at 113 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 72 finish task at 90 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 94 finish task at 267 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 128 finish task at 104 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 141 finish task at 689 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 184 finish task at 858 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 31 finish task at 954 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 99 finish task at 560 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 116 finish task at 523 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 137 finish task at 406 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 139 finish task at 904 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] Agent 148 finish task at 5 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.847] [Planner] [info] 21 tasks has been finished at timestep 54
+[2026-12-20 09:47:06.847] [Planner] [info] ############## Timestep 57 ##############
+[2026-12-20 09:47:06.857] [Planner] [info] MDPIBT: Succeed, runtime: 0.009, remove dependency time: 0.000, path generation time: 0.005
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 89 finish task at 819 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 114 finish task at 15 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 160 finish task at 20 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 177 finish task at 502 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 180 finish task at 736 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 193 finish task at 151 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 196 finish task at 105 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 198 finish task at 941 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 96 finish task at 891 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 199 finish task at 701 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 0 finish task at 337 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 112 finish task at 579 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 156 finish task at 707 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] Agent 182 finish task at 487 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.857] [Planner] [info] 14 tasks has been finished at timestep 57
+[2026-12-20 09:47:06.857] [Planner] [info] ############## Timestep 60 ##############
+[2026-12-20 09:47:06.867] [Planner] [info] MDPIBT: Succeed, runtime: 0.010, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 40 finish task at 548 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 83 finish task at 432 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 106 finish task at 484 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 107 finish task at 649 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 23 finish task at 942 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 46 finish task at 345 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 70 finish task at 403 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 91 finish task at 686 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 171 finish task at 919 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 174 finish task at 123 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 185 finish task at 530 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] Agent 162 finish task at 165 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.868] [Planner] [info] 12 tasks has been finished at timestep 60
+[2026-12-20 09:47:06.868] [Planner] [info] ############## Timestep 63 ##############
+[2026-12-20 09:47:06.884] [Planner] [info] MDPIBT: Succeed, runtime: 0.016, remove dependency time: 0.002, path generation time: 0.004
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 10 finish task at 5 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 70 finish task at 339 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 73 finish task at 914 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 120 finish task at 672 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 142 finish task at 220 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 148 finish task at 64 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 29 finish task at 44 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 135 finish task at 984 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 172 finish task at 11 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 37 finish task at 803 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] Agent 66 finish task at 288 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.885] [Planner] [info] 11 tasks has been finished at timestep 63
+[2026-12-20 09:47:06.885] [Planner] [info] ############## Timestep 66 ##############
+[2026-12-20 09:47:06.899] [Planner] [info] MDPIBT: Succeed, runtime: 0.014, remove dependency time: 0.001, path generation time: 0.004
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 31 finish task at 733 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 71 finish task at 881 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 163 finish task at 871 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 169 finish task at 3 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 75 finish task at 731 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 76 finish task at 827 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 100 finish task at 427 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 108 finish task at 416 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 112 finish task at 422 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 115 finish task at 680 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 118 finish task at 551 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.899] [Planner] [info] Agent 192 finish task at 423 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.900] [Planner] [info] Agent 33 finish task at 139 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.900] [Planner] [info] Agent 42 finish task at 391 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.900] [Planner] [info] Agent 49 finish task at 160 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.900] [Planner] [info] Agent 74 finish task at 377 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.900] [Planner] [info] Agent 128 finish task at 289 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.900] [Planner] [info] 17 tasks has been finished at timestep 66
+[2026-12-20 09:47:06.900] [Planner] [info] ############## Timestep 69 ##############
+[2026-12-20 09:47:06.921] [Planner] [info] MDPIBT: Succeed, runtime: 0.022, remove dependency time: 0.002, path generation time: 0.004
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 93 finish task at 1006 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 99 finish task at 726 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 157 finish task at 369 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 167 finish task at 153 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 181 finish task at 76 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 2 finish task at 158 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 179 finish task at 930 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 190 finish task at 294 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 195 finish task at 48 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 4 finish task at 295 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 41 finish task at 724 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 95 finish task at 642 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 125 finish task at 806 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 130 finish task at 765 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 131 finish task at 888 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] Agent 136 finish task at 324 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.922] [Planner] [info] 16 tasks has been finished at timestep 69
+[2026-12-20 09:47:06.922] [Planner] [info] ############## Timestep 72 ##############
+[2026-12-20 09:47:06.929] [Planner] [info] MDPIBT: Succeed, runtime: 0.007, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 44 finish task at 810 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 67 finish task at 459 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 84 finish task at 237 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 161 finish task at 347 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 178 finish task at 412 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 82 finish task at 266 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 0 finish task at 184 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 50 finish task at 715 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 59 finish task at 724 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 96 finish task at 666 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 107 finish task at 362 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 144 finish task at 857 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] Agent 145 finish task at 543 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.929] [Planner] [info] 13 tasks has been finished at timestep 72
+[2026-12-20 09:47:06.929] [Planner] [info] ############## Timestep 75 ##############
+[2026-12-20 09:47:06.936] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 62 finish task at 790 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 65 finish task at 569 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 83 finish task at 328 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 102 finish task at 120 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 185 finish task at 277 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 187 finish task at 470 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 188 finish task at 508 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 193 finish task at 507 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 15 finish task at 628 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 27 finish task at 183 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 174 finish task at 306 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 109 finish task at 778 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 150 finish task at 703 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 162 finish task at 81 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 173 finish task at 457 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 191 finish task at 375 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 196 finish task at 352 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] Agent 197 finish task at 90 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.936] [Planner] [info] 18 tasks has been finished at timestep 75
+[2026-12-20 09:47:06.936] [Planner] [info] ############## Timestep 78 ##############
+[2026-12-20 09:47:06.942] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 23 finish task at 585 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 55 finish task at 259 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 56 finish task at 999 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 138 finish task at 286 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 166 finish task at 291 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 18 finish task at 715 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 20 finish task at 243 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 79 finish task at 767 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 83 finish task at 324 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.942] [Planner] [info] Agent 98 finish task at 328 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.943] [Planner] [info] Agent 42 finish task at 162 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.943] [Planner] [info] Agent 92 finish task at 55 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.943] [Planner] [info] Agent 120 finish task at 653 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.943] [Planner] [info] Agent 182 finish task at 12 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.943] [Planner] [info] 14 tasks has been finished at timestep 78
+[2026-12-20 09:47:06.943] [Planner] [info] ############## Timestep 81 ##############
+[2026-12-20 09:47:06.949] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 3 finish task at 207 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 12 finish task at 653 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 19 finish task at 75 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 34 finish task at 65 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 39 finish task at 570 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 86 finish task at 859 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 137 finish task at 294 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 140 finish task at 170 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 147 finish task at 408 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 61 finish task at 761 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 100 finish task at 204 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 36 finish task at 745 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 38 finish task at 74 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 44 finish task at 644 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 45 finish task at 997 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 70 finish task at 592 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 88 finish task at 917 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 94 finish task at 449 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 104 finish task at 984 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 110 finish task at 263 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] Agent 112 finish task at 610 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.949] [Planner] [info] 21 tasks has been finished at timestep 81
+[2026-12-20 09:47:06.949] [Planner] [info] ############## Timestep 84 ##############
+[2026-12-20 09:47:06.958] [Planner] [info] MDPIBT: Succeed, runtime: 0.009, remove dependency time: 0.001, path generation time: 0.004
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 21 finish task at 692 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 77 finish task at 684 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 85 finish task at 512 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 105 finish task at 689 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 116 finish task at 769 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 119 finish task at 524 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 120 finish task at 717 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.958] [Planner] [info] Agent 175 finish task at 1003 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 9 finish task at 654 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 17 finish task at 838 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 32 finish task at 810 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 72 finish task at 463 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 79 finish task at 895 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 141 finish task at 325 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 143 finish task at 875 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 145 finish task at 670 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 146 finish task at 244 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 53 finish task at 140 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 69 finish task at 329 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] Agent 174 finish task at 301 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.959] [Planner] [info] 20 tasks has been finished at timestep 84
+[2026-12-20 09:47:06.959] [Planner] [info] ############## Timestep 87 ##############
+[2026-12-20 09:47:06.966] [Planner] [info] MDPIBT: Succeed, runtime: 0.007, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 35 finish task at 609 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 43 finish task at 341 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 47 finish task at 868 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 48 finish task at 566 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 62 finish task at 976 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 73 finish task at 732 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 90 finish task at 950 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 118 finish task at 35 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 122 finish task at 82 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 129 finish task at 777 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 167 finish task at 534 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 175 finish task at 1006 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 189 finish task at 506 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 31 finish task at 728 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 74 finish task at 301 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 78 finish task at 131 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 84 finish task at 592 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 134 finish task at 957 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 163 finish task at 512 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 164 finish task at 631 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 20 finish task at 377 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 40 finish task at 942 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 63 finish task at 756 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 153 finish task at 19 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] Agent 193 finish task at 735 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.966] [Planner] [info] 25 tasks has been finished at timestep 87
+[2026-12-20 09:47:06.966] [Planner] [info] ############## Timestep 90 ##############
+[2026-12-20 09:47:06.973] [Planner] [info] MDPIBT: Succeed, runtime: 0.007, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 0 finish task at 44 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 7 finish task at 481 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 9 finish task at 781 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 12 finish task at 811 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 22 finish task at 1002 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 67 finish task at 870 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 115 finish task at 625 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 140 finish task at 266 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 19 finish task at 65 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 82 finish task at 512 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 98 finish task at 525 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 196 finish task at 582 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 15 finish task at 877 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 78 finish task at 197 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 84 finish task at 464 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 113 finish task at 838 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 159 finish task at 1004 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 177 finish task at 16 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] Agent 189 finish task at 477 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.973] [Planner] [info] 19 tasks has been finished at timestep 90
+[2026-12-20 09:47:06.973] [Planner] [info] ############## Timestep 93 ##############
+[2026-12-20 09:47:06.980] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 3 finish task at 295 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 172 finish task at 505 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 39 finish task at 829 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 124 finish task at 944 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 161 finish task at 50 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 162 finish task at 297 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 4 finish task at 719 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 50 finish task at 619 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 123 finish task at 998 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 181 finish task at 505 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] Agent 186 finish task at 659 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.980] [Planner] [info] 11 tasks has been finished at timestep 93
+[2026-12-20 09:47:06.980] [Planner] [info] ############## Timestep 96 ##############
+[2026-12-20 09:47:06.990] [Planner] [info] MDPIBT: Succeed, runtime: 0.010, remove dependency time: 0.001, path generation time: 0.004
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 12 finish task at 939 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 14 finish task at 849 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 27 finish task at 668 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 33 finish task at 584 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 74 finish task at 402 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 95 finish task at 940 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 146 finish task at 90 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 168 finish task at 772 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 170 finish task at 713 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 194 finish task at 733 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 5 finish task at 354 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 20 finish task at 340 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 120 finish task at 773 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 164 finish task at 728 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 187 finish task at 76 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 192 finish task at 786 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 10 finish task at 220 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 80 finish task at 238 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] Agent 190 finish task at 748 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.991] [Planner] [info] 19 tasks has been finished at timestep 96
+[2026-12-20 09:47:06.991] [Planner] [info] ############## Timestep 99 ##############
+[2026-12-20 09:47:06.997] [Planner] [info] MDPIBT: Succeed, runtime: 0.006, remove dependency time: 0.000, path generation time: 0.004
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 41 finish task at 462 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 92 finish task at 351 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 112 finish task at 936 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 130 finish task at 875 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 1 finish task at 860 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 83 finish task at 591 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 88 finish task at 873 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 121 finish task at 293 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 133 finish task at 181 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 136 finish task at 563 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 154 finish task at 1004 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 178 finish task at 722 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 9 finish task at 914 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 81 finish task at 97 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 148 finish task at 29 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] Agent 176 finish task at 450 of type Travel after waiting for 0 timesteps
+[2026-12-20 09:47:06.997] [Planner] [info] 16 tasks has been finished at timestep 99
+
+Throughput: 5.34
+Single agent solver runtime: 0
+Std of tile usage: 0.00103403
+Average wait at each timestep: 1.40527
+Average path length of each finished task: 26.0993
+Average path length of each task: 22.4634
+Average number of turns: 58.78
+
+Done!
+*** Saving 3 ***
+Done! (0.004094 s)
+[2026-12-20 09:47:07.010] [Planner] [info] Overall runtime: 0.355782 seconds.

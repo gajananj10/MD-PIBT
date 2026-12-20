@@ -1,0 +1,17 @@
+{"tag":"random-32-32-20_s1_n50_seed0","result":{"valid": true, "T": 53, "N": 50, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 50, "errors": []}}
+{"tag":"random-32-32-20_s2_n50_seed0","result":{"valid": true, "T": 61, "N": 50, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 50, "errors": []}}
+{"tag":"random-32-32-20_s3_n50_seed0","result":{"valid": true, "T": 50, "N": 50, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 50, "errors": []}}
+{"tag":"random-32-32-20_s1_n100_seed0","result":{"valid": true, "T": 58, "N": 100, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 100, "errors": []}}
+{"tag":"random-32-32-20_s2_n100_seed0","result":{"valid": true, "T": 64, "N": 100, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 100, "errors": []}}
+{"tag":"random-32-32-20_s3_n100_seed0","result":{"valid": true, "T": 58, "N": 100, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 100, "errors": []}}
+{"tag":"random-32-32-20_s1_n150_seed0","result":{"valid": true, "T": 69, "N": 150, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 150, "errors": []}}
+{"tag":"random-32-32-20_s2_n150_seed0","result":{"valid": true, "T": 83, "N": 150, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 150, "errors": []}}
+{"tag":"random-32-32-20_s3_n150_seed0","result":{"valid": true, "T": 73, "N": 150, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 150, "errors": []}}
+{"tag":"random-32-32-20_s1_n200_seed0","result":{"valid": true, "T": 84, "N": 200, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 200, "errors": []}}
+{"tag":"random-32-32-20_s2_n200_seed0","result":{"valid": true, "T": 70, "N": 200, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 200, "errors": []}}
+{"tag":"random-32-32-20_s3_n200_seed0","result":{"valid": true, "T": 113, "N": 200, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 197, "errors": []}}
+{"tag":"warehouse-10-20-10-2-1_s1_n100_seed0","result":{"valid": true, "T": 215, "N": 100, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 100, "errors": []}}
+{"tag":"warehouse-10-20-10-2-1_s2_n100_seed0","result":{"valid": true, "T": 389, "N": 100, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 99, "errors": []}}
+{"tag":"warehouse-10-20-10-2-1_s1_n200_seed0","result":{"valid": true, "T": 397, "N": 200, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 190, "errors": []}}
+{"tag":"warehouse-10-20-10-2-1_s2_n200_seed0","result":{"valid": true, "T": 389, "N": 200, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 197, "errors": []}}
+{"tag":"random-32-32-20_s1_n150_seed0","result":{"valid": true, "T": 69, "N": 150, "vertex_conflicts": 0, "edge_conflicts": 0, "illegal_moves": 0, "agents_at_goal_final": 150, "errors": []}}
