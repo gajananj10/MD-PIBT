@@ -1,0 +1,87 @@
+stern2019 True 10.1609/socs.v10i1.18510 
+sharon2015cbs True 10.1016/j.artint.2014.11.006 
+li2022lns2 True 10.1609/aaai.v36i9.21266 
+okumura2022pibt True 10.1016/j.artint.2022.103752 
+okumura2023lacam True 10.1609/aaai.v37i10.26377 
+okumura2023lacamstar True 10.24963/ijcai.2023/28 
+okumura2024lacam3 True 10.65109/yqid4918 
+jiang2026mdpibt True 10.1109/iros61738.2026.11776831 1.0
+li2021rhcr False  
+jiang2024scaling True 10.1609/socs.v17i1.31565 
+chen2024traffic True 10.1609/aaai.v38i18.30054 
+zang2025ggo True 10.1609/aaai.v39i14.33614 
+morag2023failures True 10.1609/socs.v16i1.27282 
+liang2025rtlacam True 10.1609/socs.v18i1.35993 
+jiang2025tenthousand True 10.1109/icra55743.2025.11127445 
+sartoretti2019primal True 10.1109/lra.2019.2903261 
+damani2021primal2 True 10.1109/lra.2021.3062803 1.0
+ma2021dhc True 10.1109/icra48506.2021.9560748 
+ma2021dcc True 10.1109/lra.2021.3139145 1.0
+li2020gnn True 10.1109/iros45743.2020.9341668 1.0
+li2022pico True 10.1109/icra46639.2022.9811643 
+lin2023sacha True 10.1109/lra.2023.3292004 
+skrynnik2023switch True 10.1109/tnnls.2023.3303502 
+skrynnik2024follower True 10.1609/aaai.v38i16.29704 1.0
+skrynnik2024matslp True 10.1609/aaai.v38i16.29703 1.0
+andreychuk2025mapfgpt True 10.1609/aaai.v39i22.34477 1.0
+skrynnik2025pogema False  
+he2024alpha True 10.1109/icra57147.2024.10611301 1.0
+veerapaneni2024improving True 10.1609/icaps.v34i1.31522 
+veerapaneni2025worksmarter True 10.1109/icra55743.2025.11128836 
+wang2025lns2rl True 10.1609/aaai.v39i22.34501 
+sagirova2025srmt False  
+yang2026mapfworld True 10.1109/lra.2026.3726342 1.0
+vyaltsev2026mastermind False  
+vyaltsev2026learncomm False  
+he2025social True 10.1016/j.artint.2025.104397 
+shi2026forecastmapf True 10.1109/iros61738.2026.11777561 
+atzmon2020robust True 10.1613/jair.1.11734 
+shahar2021safe True 10.1613/jair.1.12397 
+ma2017delay True 10.1609/aaai.v31i1.11035 
+honig2019adg False  
+berndt2023reorder True 10.1109/tro.2023.3344051 
+su2024btpg True 10.1609/aaai.v38i16.29706 
+okumura2021timeindep True 10.1609/aaai.v35i13.17347 
+zhang2024planexec True 10.1609/icaps.v34i1.31534 
+zhang2025concurrent True 10.1609/aaai.v39i22.34506 
+liu2024execution True 10.1609/socs.v17i1.31543 
+feng2024ses True 10.1609/icaps.v34i1.31477 
+nekvinda2021contingent True 10.1109/ictai52525.2021.00079 
+zhuang2025rlmapf True 10.1109/lra.2025.3554099 
+zhang2026ppss True 10.1109/lra.2026.3732901 
+strawn2025cpsolver False  1.0
+parimi2026belief False  
+bogatarkan2025dmapf True 10.1017/s1471068425100276 
+dogru2025dpomapf True 10.5220/0013159800003890 
+nordstrom2026astart True 10.21203/rs.3.rs-9266655/v1 
+zhu2021interaction True 10.1109/lra.2021.3061073 1.0
+chivagil2025predictability True 10.65109/hhpp1298 
+lindemann2023conformal True 10.1109/lra.2023.3292071 
+dixit2023adaptive False  
+huriot2025conformaldec True 10.1109/icra55743.2025.11128015 
+lekeufack2024cdt True 10.1109/icra57147.2024.10610041 
+muthali2023reach True 10.1109/cdc49753.2023.10383723 
+salzmann2020trajectron True 10.1007/978-3-030-58523-5_40 
+yuan2021agentformer True 10.1109/iccv48922.2021.00967 
+rudenko2020survey True 10.1177/0278364920917446 
+shi2024mtrpp True 10.1109/tpami.2024.3352811 
+kondo2024rmader True 10.1109/lra.2023.3342561 1.0
+senbaslar2024dream True 10.1109/tro.2024.3509015 
+senbaslar2022async True 10.1109/iros47612.2022.9981760 
+senbaslar2023rlss True 10.1007/s10514-023-10104-w 
+park2023dlsc True 10.1109/tro.2023.3279903 
+park2025goalconv True 10.1177/02783649241312352 
+lee2025mcswarm False  
+grover2023deadlock True 10.1177/02783649221074718 1.0
+chen2024deadlockmpc True 10.1109/tac.2024.3393126 
+wu2024sogm True 10.1109/icra57147.2024.10610670 
+everett2021pedestrian True 10.1109/access.2021.3050338 
+fan2020distributed True 10.1177/0278364920916531 
+liu2021dsrnn True 10.1109/icra48506.2021.9561595 
+liu2020mapper True 10.1109/iros45743.2020.9340876 
+bui2026teamconnected True 10.1613/jair.1.19915 
+fioravantes2026commtree True 10.1613/jair.1.19325 
+saboia2022achord False  
+nebel2019implicit True 10.1613/jair.1.11376 
+ballotta2025commdelay True 10.1109/tvt.2025.3546857 
+wang2025survey False  

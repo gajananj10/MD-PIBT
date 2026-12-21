@@ -1,0 +1,303 @@
+{
+ "sagirova2025srmt": {
+  "query": "SRMT: Shared Memory for Multi-agent Lifelong Pathfinding",
+  "arxiv_hits": [
+   {
+    "id": "2501.13200",
+    "title": "SRMT: Shared Memory for Multi-agent Lifelong Pathfinding",
+    "authors": [
+     "Sagirova, Alsu",
+     "Kuratov, Yuri",
+     "Burtsev, Mikhail"
+    ],
+    "date": "2025/01/22"
+   }
+  ]
+ },
+ "vyaltsev2026mastermind": {
+  "query": "Decentralized Master-Mind: Joint Action Refinement through Iterative Intent Denoising",
+  "arxiv_hits": [
+   {
+    "id": "2609.32019",
+    "title": "Decentralized Master-Mind: Joint Action Refinement through Iterative Intent Denoising in Multi-Agent Pathfinding",
+    "authors": [
+     "Vyaltsev, Valeriy",
+     "Andreychuk, Anton",
+     "Zlotnikova, Taisia",
+     "Yakovlev, Konstantin",
+     "Panov, Aleksandr",
+     "Skrynnik, Alexey"
+    ],
+    "date": "2026/09/25"
+   }
+  ]
+ },
+ "vyaltsev2026learncomm": {
+  "query": "Learning to Communicate Locally for Large-Scale Multi-Agent Pathfinding",
+  "arxiv_hits": [
+   {
+    "id": "2605.07637",
+    "title": "Learning to Communicate Locally for Large-Scale Multi-Agent Pathfinding",
+    "authors": [
+     "Vyaltsev, Valeriy",
+     "Sagirova, Alsu",
+     "Andreychuk, Anton",
+     "Bulichev, Oleg",
+     "Kuratov, Yuri",
+     "Yakovlev, Konstantin",
+     "Panov, Aleksandr",
+     "Skrynnik, Alexey"
+    ],
+    "date": "2026/05/08"
+   }
+  ]
+ },
+ "parimi2026belief": {
+  "query": "Belief-Aware Multi-Agent Path Finding under Map Uncertainty",
+  "arxiv_hits": [
+   {
+    "id": "2609.40269",
+    "title": "Belief-Aware Multi-Agent Path Finding under Map Uncertainty",
+    "authors": [
+     "Parimi, Viraj",
+     "Chan, Shao-Hung",
+     "Zhang, Han",
+     "Chen, Jingkai",
+     "Williams, Brian"
+    ],
+    "date": "2026/09/30"
+   }
+  ]
+ },
+ "lee2025mcswarm": {
+  "query": "MC-Swarm: Minimal-Communication Multi-Agent Trajectory Planning",
+  "arxiv_hits": [
+   {
+    "id": "2505.08593",
+    "title": "MC-Swarm: Minimal-Communication Multi-Agent Trajectory Planning and Deadlock Resolution for Quadrotor Swarm",
+    "authors": [
+     "Lee, Yunwoo",
+     "Park, Jungwon"
+    ],
+    "date": "2025/05/13"
+   }
+  ]
+ },
+ "wang2025survey": {
+  "query": "Where Paths Collide: A Comprehensive Survey of Classic and Learning-Based Multi-Agent Pathfinding",
+  "arxiv_hits": [
+   {
+    "id": "2505.19219",
+    "title": "Where Paths Collide: A Comprehensive Survey of Classic and Learning-Based Multi-Agent Pathfinding",
+    "authors": [
+     "Wang, Shiyue",
+     "Xu, Haozheng",
+     "Zhang, Yuhan",
+     "Lin, Jingran",
+     "Lu, Changhong",
+     "Wang, Xiangfeng",
+     "Li, Wenhao"
+    ],
+    "date": "2025/05/25"
+   }
+  ]
+ },
+ "skrynnik2025pogema": {
+  "query": "POGEMA: A Benchmark Platform for Cooperative Multi-Agent Pathfinding",
+  "arxiv_hits": [
+   {
+    "id": "2407.14931",
+    "title": "POGEMA: A Benchmark Platform for Cooperative Multi-Agent Pathfinding",
+    "authors": [
+     "Skrynnik, Alexey",
+     "Andreychuk, Anton",
+     "Borzilov, Anatolii",
+     "Chernyavskiy, Alexander",
+     "Yakovlev, Konstantin",
+     "Panov, Aleksandr"
+    ],
+    "date": "2024/07/20"
+   }
+  ]
+ },
+ "li2021rhcr": {
+  "query": "Lifelong Multi-Agent Path Finding in Large-Scale Warehouses",
+  "arxiv_hits": [
+   {
+    "id": "2005.07371",
+    "title": "Lifelong Multi-Agent Path Finding in Large-Scale Warehouses",
+    "authors": [
+     "Li, Jiaoyang",
+     "Tinka, Andrew",
+     "Kiesel, Scott",
+     "Durham, Joseph W.",
+     "Kumar, T. K. Satish",
+     "Koenig, Sven"
+    ],
+    "date": "2020/05/15"
+   }
+  ],
+  "crossref_title_query": [
+   {
+    "DOI": "10.65109/pckl2695",
+    "title": [
+     "Lifelong Multi-Agent Path Finding in Large-Scale Warehouses"
+    ],
+    "authors": [
+     "Li",
+     "Tinka",
+     "Kiesel",
+     "Durham",
+     "Kumar",
+     "Koenig"
+    ],
+    "container": [
+     "International Joint Conference on Autonomous Agents and Multiagent Systems",
+     "Proceedings of the Third International Joint Conference on Autonomous Agents and Multiagent Systems - Volume 1"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2020,
+       5,
+       5
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.1609/aaai.v35i13.17344",
+    "title": [
+     "Lifelong Multi-Agent Path Finding in Large-Scale Warehouses"
+    ],
+    "authors": [
+     "Li",
+     "Tinka",
+     "Kiesel",
+     "Durham",
+     "Kumar",
+     "Koenig"
+    ],
+    "container": [
+     "Proceedings of the AAAI Conference on Artificial Intelligence"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       18
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.32388/jwswcy",
+    "title": [
+     "Enhancing Lifelong Multi-Agent Path Finding with Cache Mechanism"
+    ],
+    "authors": [
+     "Tang",
+     "Yu",
+     "Zheng",
+     "Kumar",
+     "Li",
+     "Koenig"
+    ],
+    "container": null,
+    "issued": {
+     "date-parts": [
+      [
+       2025,
+       1,
+       13
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.65109/tnmo6004",
+    "title": [
+     "Lifelong Multi-Agent Path Finding for Online Pickup and Delivery Tasks"
+    ],
+    "authors": [
+     "Ma",
+     "Li",
+     "Kumar",
+     "Koenig"
+    ],
+    "container": [
+     "International Joint Conference on Autonomous Agents and Multiagent Systems",
+     "Proceedings of the Third International Joint Conference on Autonomous Agents and Multiagent Systems - Volume 1"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2017,
+       5,
+       8
+      ]
+     ]
+    }
+   },
+   {
+    "DOI": "10.1609/socs.v10i1.18483",
+    "title": [
+     "Multi-Agent Path Finding for Large Agents"
+    ],
+    "authors": [
+     "Li",
+     "Surynek",
+     "Felner",
+     "Ma",
+     "Kumar",
+     "Koenig"
+    ],
+    "container": [
+     "Proceedings of the International Symposium on Combinatorial Search"
+    ],
+    "issued": {
+     "date-parts": [
+      [
+       2021,
+       9,
+       1
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "dixit2023adaptive": {
+  "query": "Adaptive Conformal Prediction for Motion Planning among Dynamic Agents",
+  "arxiv_hits": [
+   {
+    "id": "2212.00278",
+    "title": "Adaptive Conformal Prediction for Motion Planning among Dynamic Agents",
+    "authors": [
+     "Dixit, Anushri",
+     "Lindemann, Lars",
+     "Wei, Skylar",
+     "Cleaveland, Matthew",
+     "Pappas, George J.",
+     "Burdick, Joel W."
+    ],
+    "date": "2022/12/01"
+   }
+  ]
+ },
+ "senbaslar2024dream": {
+  "query": "DREAM: Decentralized Real-time Asynchronous Probabilistic Trajectory Planning",
+  "arxiv_hits": [
+   {
+    "id": "2307.15887",
+    "title": "DREAM: Decentralized Real-time Asynchronous Probabilistic Trajectory Planning for Collision-free Multi-Robot Navigation in Cluttered Environments",
+    "authors": [
+     "Şenbaşlar, Baskın",
+     "Sukhatme, Gaurav S."
+    ],
+    "date": "2023/07/29"
+   }
+  ]
+ }
+}
